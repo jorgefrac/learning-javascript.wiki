@@ -1,7 +1,9 @@
+### Sintaxis
 Declaración de una **variable**
 ```javascript
 var name;
 ```
+### Tipos de variables
 
 Obtener un elemento mediante su nombre de _**id**_
 ```javascript
