@@ -4,7 +4,12 @@ Declaración de una **variable**
 var name;
 ```
 ### Tipos de variables
+*
+*
+*
+*
 
+### Selectores
 Obtener un elemento mediante su nombre de _**id**_
 ```javascript
 var name = document.getElementById("name");
