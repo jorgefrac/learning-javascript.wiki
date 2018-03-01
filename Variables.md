@@ -4,10 +4,30 @@ Declaración de una **variable**
 var name;
 ```
 ### Tipos de variables
+* Boolean
+* String
 *
 *
-*
-*
+
+### Operadoras aritméticos
+* ( + ) sumar
+* ( - ) restar
+* ( * ) Multiplicar
+* ( / ) Dividir
+* ( % ) Residuo
+
+### Operadores lógicos
+* !=
+* !==
+* ==
+* ===
+* <
+* >
+* <=
+* >=
+* &&
+* ||
+
 
 ### Selectores
 Obtener un elemento mediante su nombre de _**id**_
