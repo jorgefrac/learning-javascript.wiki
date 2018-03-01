@@ -10,23 +10,23 @@ var name;
 *
 
 ### Operadoras aritméticos
-* ( + ) sumar
-* ( - ) restar
-* ( * ) Multiplicar
-* ( / ) Dividir
-* ( % ) Residuo
+* `+` sumar
+* `-` restar
+* `*` Multiplicar
+* `/` Dividir
+* `%` Residuo
 
 ### Operadores lógicos
-* !=
-* !==
-* ==
-* ===
-* <
-* >
-* <=
-* >=
-* &&
-* ||
+* `!=`
+* `!==`
+* `==`
+* `===`
+* `<`
+* `>`
+* `<=`
+* `>=`
+* `&&`
+* `||`
 
 
 ### Selectores
