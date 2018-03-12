@@ -1,1 +1,3 @@
-Welcome to the learning-javascript wiki!
+**Eloquent JavaScript**
+
+_3rd edition_
