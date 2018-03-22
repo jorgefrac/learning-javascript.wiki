@@ -1,5 +1,20 @@
-### Get name class
-Obtener el nombre de una _clase _de un **elemento** en especifico.
+## Substring
+
+```
+cad.substring(inicio, fin);
 ```
 
 ```
+var cad = "Cadena de texto";
+```
+
+```
+for (var i = 0; i < cad.length; i++) {
+	if(cad[i]==" "){
+		num = i;
+		first = cad.substring(0, num);
+		second = cad.substring(num);
+	}
+}
+```
+
