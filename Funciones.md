@@ -1,14 +1,19 @@
+## classList
+```
+element.classList.add("myclass");
+```
+
 ## Substring
 
-```
+```javascript
 cad.substring(inicio, fin);
 ```
 
-```
+```javascript
 var cad = "Cadena de texto";
 ```
 
-```
+```javascript
 for (var i = 0; i < cad.length; i++) {
 	if(cad[i]==" "){
 		num = i;
