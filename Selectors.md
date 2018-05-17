@@ -20,7 +20,9 @@ console.log(element.dataset.name);
 ```
 ### Query selector
 ```javascript
+//Class name
 document.querySelector(".example");
+//Id name
 document.querySelector("#example");
 ```
 
