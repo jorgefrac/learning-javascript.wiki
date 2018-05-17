@@ -18,3 +18,9 @@ var name = document.getElementsByClassName("name");
 var element = document.getElementById('selectors');
 console.log(element.dataset.name);
 ```
+### Query selector
+```javascript
+document.querySelector(".example");
+document.querySelector("#example");
+```
+
