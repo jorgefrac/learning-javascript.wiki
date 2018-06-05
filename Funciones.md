@@ -3,6 +3,7 @@ Agregar una class a un element
 ```javascript
 element.classList.add("myclass");
 ```
+## addEventListener
 
 ## Substring
 
