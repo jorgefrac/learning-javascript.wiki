@@ -13,3 +13,14 @@ var $input = document.createElement('input');
 //Insert in container
 $Container.appendChild($input);
 ```
+
+Attr input type text
+```javascript
+//Input add Attr
+$input.name = "name";
+$input.id = "name";
+$input.type = "text";
+$input.required = true;
+$input.autofocus = true;
+$input.placeholder = "My name";
+```
