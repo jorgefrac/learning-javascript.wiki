@@ -13,7 +13,7 @@ var $input = document.createElement('input');
 //Insert in container
 $Container.appendChild($input);
 ```
-
+### Input
 Attr input type text
 ```javascript
 //Input add Attr
@@ -23,4 +23,10 @@ $input.type = "text";
 $input.required = true;
 $input.autofocus = true;
 $input.placeholder = "My name";
+```
+
+### Link
+```javascript
+$a.innerHTML  = result[i].title;
+$a.href = result[i].url;
 ```
