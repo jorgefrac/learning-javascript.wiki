@@ -7,3 +7,8 @@ let numbers = [1, 2, 3, 4, 5];
 let name = "Frank";
 name.toUpperCase; //"FRANK";
 ```
+
+Replace letter
+```
+console.log("papa".replace("p", "m"));
+```
